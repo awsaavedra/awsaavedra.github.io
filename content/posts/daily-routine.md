@@ -96,6 +96,7 @@ Focus on core work tasks without interruptions.
   - 🌿 Black cumin by Simply Organic
   - 🌶️ Pepper + long pepper by Simply Organic
   - 🌿 Coriander by Simply Organic
+- Side of seaweed: nori or dulce
 - 🫒 Cooking oil: avocado oil
 - Chicken stock + 50 percent boiled water from scratch put in after frying items above in oil
   -  [recipe here](https://www.youtube.com/watch?v=3k20zFlbFfE)
