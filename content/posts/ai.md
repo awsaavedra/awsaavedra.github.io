@@ -374,5 +374,5 @@ Extract from Founding Statement of Dartmouth Conference, McCarthy et al, 1955
 "it's not that hard" apparently has been the default mode for awhile. I think this many false starts are necessary reasons for people to be skeptical but not sufficient given the current rate of progress.
 
 
-
+https://web.archive.org/web/20070613184827/http://yudkowsky.net/singularity.html
 
