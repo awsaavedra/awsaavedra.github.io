@@ -530,6 +530,7 @@ I wrote a lot of other information on my finance blog posts for you.
 33. https://andymatuschak.org/
 34. http://blog.loomofreality.org/
 35. https://geohot.github.io/blog/
+36. https://www.hardtowrite.com/
 
 </details>
 
