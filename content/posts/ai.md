@@ -331,6 +331,8 @@ The book written on this topic is Erewhon: The Book of the Machines by Samuel Bu
 
 # Additional Resources
 
+https://www.mts.now/ follow along as the singularity unfolds!
+
 I did a project of building ChatGPT2, here you go: https://github.com/awsaavedra/building-an-llm-from-scratch 
 
 [What Is ChatGPT Doing … and Why Does It Work? by Stephen Wolfram](https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/)
